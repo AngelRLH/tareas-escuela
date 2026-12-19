@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title> 
+   <style>
+  h1 {
+    color:red;
+    font-family: "oswald";
+    font-size: 50;
+  }
+
+</style>
+</head>
+<body>
+    <script>
+        function suma(a,b)
+{
+      let resultado = a + b
+      document.write(resultado)
+}
+function texto(cadena,colortexto,tam)
+{
+      document.write("<font size="+tam+" color="+colortexto+"><b>"+cadena+"</b></font>")
+}
+function texto2(cadena, tam)
+{
+      document.write("<h"+tam+">"+cadena+"</h"+tam+">")
+}
+function salta()
+{
+      document.write("<br>")
+}
+suma(40,80)
+salta()
+texto("saludos a todos","navy",3)
+salta()
+texto("Bienvenidos","orange",3)
+salta()
+
+texto2("hola H con  3",3)
+texto2("hola H con 6",50,"red","oswald")
+
+//STYLE,H CON COLORES,TAMAÑOS Y TIPOGRAFIA
+
+    </script>
+</body>
+</html>
+
+
